@@ -1,11 +1,13 @@
 # Fibonacci Service
 
+Fibonacci sequence numbers as a service.
+
 ## API
 
 An http based API is exposed on port 8080.
 
-`GET /{n}` -> get first n fibonacci numbers
-`GET /metrics` -> get metrics in prometheus compatible format
+- `GET /{n}` -> get first n fibonacci numbers. Happy-path response looks like `{"result": [1, 1, 2, 3, 5]}` and error responses look like `{"error": "<error description>"}`.
+- `GET /metrics` -> get metrics in prometheus compatible format
 
 ## How to build
 
